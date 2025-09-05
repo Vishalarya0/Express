@@ -14,3 +14,12 @@ app.use((req, res) => {
     res.status(404).send('404 Not Found');
 });
 
+app.use((req, res) => {
+    console.log(req);
+    res.send('Hello from Express!');
+    
+
+});
+
+
+
